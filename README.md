@@ -1,12 +1,17 @@
-# AI Overlay (Gemini Vision) - Screenshot to Answer
+# Stealth App Overlay (Gemini Vision)
 
 ## What it is
-This is a small desktop overlay app that uses **Google Gemini Vision** to look at a screenshot and generate a helpful answer.
+This is a small **always-on-top** desktop overlay that uses **Google Gemini Vision** to look at your screen (via screenshot) and generate a helpful answer.
 
 It runs as a **tray app** and supports global hotkeys:
 - `Ctrl+Shift+Z` : Capture screenshot + ask Gemini
 - `Ctrl+Shift+G` : Toggle Ghost Mode (click-through)
 - `Alt+↑ / Alt+↓` : Scroll the active tab
+
+## Stealth / “hide from browser” behavior
+- **Ghost Mode (click-through)**: when enabled, the overlay window becomes non-interactive so clicks go to whatever is underneath (e.g. your browser).
+- **Hotkeys are suppressed**: global hotkeys are registered with `keyboard.add_hotkey(..., suppress=True)` so the keystrokes don’t get forwarded into the active window (your browser won’t receive `Ctrl+Shift+Z`, etc.).
+- **Windows display affinity**: the app uses `SetWindowDisplayAffinity` to reduce accidental capture/recording (best-effort; behavior depends on OS / capture method).
 
 ## How it works
 The app has two modes:
