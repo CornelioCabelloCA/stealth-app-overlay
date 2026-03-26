@@ -1,0 +1,15 @@
+# Core UI Framework
+PyQt6
+PyQt6-WebEngine
+
+# Used to grab the QPixmap buffer into something Google GenAI can read
+Pillow
+
+# SDK for Gemini Vision API
+google-generativeai
+
+# Global Hotkeys listener
+keyboard
+
+# Markdown to HTML rendering for formatted AI responses
+markdown

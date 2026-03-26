@@ -1,0 +1,12 @@
+dist/
+build/
+__pycache__/
+.pytest_cache/
+
+# App runtime/credentials
+settings.json
+
+# Binaries
+*.exe
+*.dll
+*.pyd

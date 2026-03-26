@@ -1,0 +1,13 @@
+{
+  "api_key": "",
+  "model": "gemini-2.5-flash",
+  "mode": "Screenshot",
+  "opacity": 90,
+  "size_preset": "Medium",
+  "pinned": true,
+  "window_x": 100,
+  "window_y": 100,
+  "context_text": "",
+  "context_file_path": ""
+}
+
